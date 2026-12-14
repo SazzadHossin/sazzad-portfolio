@@ -54,7 +54,7 @@ export const experienceData = [
     duration: "May 2026 – Aug 2026",
     type: "3-Month Internship",
     project: "RFID-Based Yarn Inventory Management System (IMS)",
-    repoUrl: "https://github.com/SazzadHossin/RFID-Yarn-Inventory-System",
+    repoUrl: "https://github.com/SazzadHossin/rfid-based-yarn-inventory-management-system",
     summary: "Engineered an enterprise-grade RFID-Based Yarn Inventory Management System (IMS) during a 3-month internship, automating procurement, warehouse receiving, stock control, production issuance, and returns.",
     highlights: [
       "Architected a 3NF MySQL database comprising 27 tables, 18 triggers, and 5 views with transactional integrity across 3 role-based portals (Administrator, Inventory Officer, Supplier).",
@@ -126,7 +126,7 @@ export const projectsData = [
     fullDescription: "Engineered an enterprise-grade RFID-Based Yarn Inventory Management System (IMS) during a 3-month Software Engineering internship at Logic Software Ltd. Built around a normalized 3NF MySQL schema with transactional triggers, views, and multi-portal role-based security.",
     image: "/project-rfid.png",
     technologies: ["PHP (PDO)", "MySQL", "HTML5", "CSS3", "JavaScript (ES6)", "Fetch API", "Git"],
-    githubUrl: "https://github.com/SazzadHossin/RFID-Yarn-Inventory-System",
+    githubUrl: "https://github.com/SazzadHossin/rfid-based-yarn-inventory-management-system",
     liveUrl: null,
     featured: true,
     highlights: [
@@ -144,7 +144,7 @@ export const projectsData = [
     fullDescription: "Collaborated in a 3-member team to develop an offline-first Flutter (Material 3) mobile application for real-time fish freshness classification across 4 classes (Fresh/Stale Rui and Tilapia) using on-device deep learning and out-of-distribution filtering.",
     image: "/project-fishfresh.png",
     technologies: ["Flutter", "Dart", "TensorFlow Lite", "EfficientNetB0", "MobileNetV2", "Google ML Kit", "CNN"],
-    githubUrl: "https://github.com/SazzadHossin/FishFresh-Scanner",
+    githubUrl: "https://github.com/SazzadHossin/fishfresh-scanner",
     liveUrl: null,
     featured: true,
     highlights: [
@@ -180,7 +180,7 @@ export const projectsData = [
     fullDescription: "Collaborated in a group project to architect and build a PHP/MySQL analytical web platform supported by a 22-table relational database schema to model crop demand, price elasticity, warehouse inventory, and market trends.",
     image: "/project-rfid.png",
     technologies: ["PHP", "MySQL", "SQL", "HTML5", "CSS3", "Data Modeling"],
-    githubUrl: "https://github.com/SazzadHossin/Agriculture-Demand-Supply-Analysis",
+    githubUrl: "https://github.com/Fairooz29/Dbms_Group_11_",
     liveUrl: null,
     featured: false,
     highlights: [
@@ -198,7 +198,7 @@ export const projectsData = [
     fullDescription: "Collaborated in a team to engineer a JavaFX desktop application adhering to Object-Oriented Programming (OOP) principles and UML system modeling. Secured 4th place among 67 competing teams at the IUB TechFest.",
     image: "/project-blood.png",
     technologies: ["Java", "JavaFX", "OOP Principles", "UML"],
-    githubUrl: "https://github.com/SazzadHossin/BDRCS-Management-System",
+    githubUrl: "https://github.com/SazzadHossin/OOP_Bangladesh_Red_Crescent_Society-main",
     liveUrl: null,
     featured: false,
     highlights: [
