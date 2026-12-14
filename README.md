@@ -16,9 +16,7 @@ This portfolio showcases my technical skills, featured projects, education, cert
 
 # 🌐 Live Demo
 
-**Portfolio:** https://sazzad-portfolio-flax.vercel.app/
-
-> Replace the URL above with your deployed Vercel link.
+**Portfolio:** https://sazzadhossin.pages.dev/
 
 ---
 
