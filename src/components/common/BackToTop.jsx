@@ -35,7 +35,7 @@ export const BackToTop = () => {
           whileHover={{ scale: 1.1, y: -2 }}
           whileTap={{ scale: 0.9 }}
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 p-3.5 rounded-full glass-panel text-brand-400 hover:text-white hover:border-brand-500/50 shadow-glow transition-all duration-300 z-40 group focus:outline-none focus:ring-2 focus:ring-brand-500"
+          className="fixed bottom-6 right-6 p-3.5 rounded-full glass-panel text-brand-600 dark:text-brand-400 hover:text-brand-700 dark:hover:text-white border border-slate-200 dark:border-slate-700/60 hover:border-brand-500/50 shadow-glow transition-all duration-300 z-40 group focus:outline-none focus:ring-2 focus:ring-brand-500"
           aria-label="Back to top"
         >
           <FaArrowUp className="w-5 h-5 transition-transform group-hover:-translate-y-0.5" />

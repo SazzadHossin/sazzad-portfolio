@@ -4,35 +4,52 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Md. Sazzad Hossin | Software Engineer & Full Stack Developer</title>
-    
+    <title>Md. Sazzad Hossin | Software Engineer, AI &amp; Cybersecurity</title>
+
     <!-- Primary Meta Tags -->
-    <meta name="title" content="Md. Sazzad Hossin | Software Engineer & Full Stack Developer" />
-    <meta name="description" content="Portfolio of Md. Sazzad Hossin - Computer Science and Engineering Graduate Candidate at IUB specializing in Full Stack Web Development, Software Engineering, AI/ML, and scalable web solutions." />
-    <meta name="keywords" content="Md Sazzad Hossin, Software Engineer, Full Stack Developer, React Developer, Node.js, AI Enthusiast, IUB, Dhaka Bangladesh, Portfolio" />
+    <meta name="title" content="Md. Sazzad Hossin | Software Engineer, AI & Cybersecurity" />
+    <meta name="description" content="Portfolio of Md. Sazzad Hossin — CSE Graduate (IUB), MSc in Cyber Security student at BUP, and former Software Engineering Intern at Logic Software Ltd. Specializing in Full Stack Development, Application Security, and Applied AI." />
+    <meta name="keywords" content="Md Sazzad Hossin, Software Engineer, Cyber Security, MSc Cyber Security BUP, Application Security, Full Stack Developer, PHP, React, Node.js, AI ML, IUB, Dhaka Bangladesh, Portfolio" />
     <meta name="author" content="Md. Sazzad Hossin" />
     <meta name="theme-color" content="#0a0d14" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sazzadhossin.dev/" />
-    <meta property="og:title" content="Md. Sazzad Hossin | Software Engineer & Full Stack Developer" />
-    <meta property="og:description" content="Explore projects, skills, research, and technical achievements of Md. Sazzad Hossin." />
+    <meta property="og:url" content="https://sazzad-portfolio-flax.vercel.app/" />
+    <meta property="og:title" content="Md. Sazzad Hossin | Software Engineer, AI & Cybersecurity" />
+    <meta property="og:description" content="CSE Graduate (IUB), MSc in Cyber Security (BUP), and Software Engineering Intern at Logic Software Ltd. Explore projects, experience, research, and certifications." />
     <meta property="og:image" content="/profile.jpg" />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://sazzadhossin.dev/" />
-    <meta property="twitter:title" content="Md. Sazzad Hossin | Software Engineer & Full Stack Developer" />
-    <meta property="twitter:description" content="Explore projects, skills, research, and technical achievements of Md. Sazzad Hossin." />
+    <meta property="twitter:url" content="https://sazzad-portfolio-flax.vercel.app/" />
+    <meta property="twitter:title" content="Md. Sazzad Hossin | Software Engineer, AI & Cybersecurity" />
+    <meta property="twitter:description" content="CSE Graduate (IUB), MSc in Cyber Security (BUP), and Software Engineering Intern at Logic Software Ltd. Explore projects, experience, research, and certifications." />
     <meta property="twitter:image" content="/profile.jpg" />
+
+    <!-- Sync saved theme before initial paint to avoid flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+            root.classList.add('light');
+          } else {
+            root.classList.add('dark');
+            root.classList.remove('light');
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
-  <body class="bg-[#0a0d14] text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden min-h-screen">
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0a0d14] dark:text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden min-h-screen transition-colors duration-300">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

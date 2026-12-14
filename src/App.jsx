@@ -6,11 +6,13 @@ import { ScrollProgress } from './components/common/ScrollProgress';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
+import { Experience } from './components/sections/Experience';
 import { Skills } from './components/sections/Skills';
 import { Projects } from './components/sections/Projects';
 import { Education } from './components/sections/Education';
 import { Research } from './components/sections/Research';
 import { Certifications } from './components/sections/Certifications';
+import { GithubLeetcodeStats } from './components/sections/GithubLeetcodeStats';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/layout/Footer';
 import { BackToTop } from './components/common/BackToTop';
@@ -39,26 +41,32 @@ export function App() {
           {/* Section 2: About Me */}
           <About />
 
-          {/* Section 3: Technical Skills */}
+          {/* Section 3: Industry Experience */}
+          <Experience />
+
+          {/* Section 4: Technical & Security Skills */}
           <Skills />
 
-          {/* Section 4: Projects Showcase */}
+          {/* Section 5: Projects Showcase */}
           <Projects />
 
-          {/* Section 5: Education */}
+          {/* Section 6: Education */}
           <Education />
 
-          {/* Section 6: AI & Machine Learning Research */}
+          {/* Section 7: Research Experience */}
           <Research />
 
-          {/* Section 7: Certifications */}
+          {/* Section 8: Certifications */}
           <Certifications />
 
-          {/* Section 8: Contact Me */}
+          {/* Section 9: GitHub & LeetCode Activity */}
+          <GithubLeetcodeStats />
+
+          {/* Section 10: Contact Me */}
           <Contact />
         </main>
 
-        {/* Section 9: Footer */}
+        {/* Footer */}
         <Footer />
 
         {/* Floating Utilities */}
