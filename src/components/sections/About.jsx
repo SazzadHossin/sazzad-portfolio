@@ -14,7 +14,7 @@ export const About = () => {
       accentBorder: "group-hover:border-blue-500/50",
       badgeColor: "bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/25",
       title: "Graduate Major",
-      description: "Pursuing Masters in Cyber Security (Professional) at Bangladesh University of Professionals (BUP) after graduating in BSc CSE from IUB.",
+      description: "Pursuing Masters in Cyber Security (Professional) at Bangladesh University of Professionals (BUP) after graduating with a BSc in CSE from IUB.",
       subtitle: "MSc in Cyber Security | BUP"
     },
     {
@@ -78,7 +78,7 @@ export const About = () => {
             Engineering &amp; <span className="text-gradient">Security Background</span>
           </h2>
           <p className="text-brand-600 dark:text-brand-400 font-semibold text-sm mt-2 font-mono">
-            BSc CSE (IUB) • MSc in Cyber Security (BUP)
+            BSc in CSE (IUB) • MSc in Cyber Security (BUP)
           </p>
           <div className="w-16 h-1 bg-gradient-to-r from-brand-500 to-brand-purple rounded-full mt-3"></div>
         </div>
