@@ -32,7 +32,7 @@ export const About = () => {
       accentBorder: "group-hover:border-cyan-500/50",
       badgeColor: "bg-cyan-500/10 text-cyan-700 dark:text-cyan-400 border-cyan-500/25",
       title: "Full Stack & AppSec",
-      description: "Hands-on experience in PHP (PDO), React.js, Node.js, 3NF MySQL schemas, RBAC, bcrypt password hashing, SQLi prevention, and audit trails.",
+      description: "Hands-on experience in Next.js, TypeScript, React.js, Node.js, PHP (PDO), PostgreSQL (RLS), 3NF MySQL schemas, RBAC, bcrypt hashing, SQLi prevention, and audit trails.",
       subtitle: "Secure Engineering"
     },
     {

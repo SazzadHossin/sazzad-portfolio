@@ -40,7 +40,7 @@ export const Skills = () => {
 
   const filteredSkills = getFilteredSkills();
 
-  const coreConcepts = ['OOP', 'SDLC', 'Database Design (3NF)', 'RBAC', 'Application Security', 'CNN', 'UML'];
+  const coreConcepts = ['OOP', 'SDLC', 'Database Design (3NF)', 'RBAC', 'Row-Level Security (RLS)', 'JWT Authentication', 'Application Security', 'REST & SSE APIs', 'CNN', 'UML'];
 
   return (
     <section id="skills" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10 transition-colors">

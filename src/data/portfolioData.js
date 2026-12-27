@@ -5,7 +5,8 @@ import {
 } from 'react-icons/fa';
 import {
   SiMysql, SiCplusplus, SiNumpy, SiPandas, SiFlutter, SiDart,
-  SiTensorflow, SiMariadb, SiXampp, SiPhpmyadmin
+  SiTensorflow, SiMariadb, SiXampp, SiPhpmyadmin,
+  SiTypescript, SiNextdotjs, SiTailwindcss, SiPrisma, SiPostgresql, SiJsonwebtokens
 } from 'react-icons/si';
 import { VscCode } from 'react-icons/vsc';
 
@@ -75,23 +76,29 @@ export const skillsData = {
     { name: "Python", level: 80, icon: FaPython, color: "#3776ab" },
     { name: "Java", level: 75, icon: FaJava, color: "#ea580c" },
     { name: "C / C++", level: 70, icon: SiCplusplus, color: "#00599c" },
-    { name: "JavaScript (ES6)", level: 80, icon: FaJs, color: "#eab308" },
+    { name: "TypeScript", level: 80, icon: SiTypescript, color: "#3178c6" },
+    { name: "JavaScript (ES6)", level: 85, icon: FaJs, color: "#eab308" },
     { name: "PHP (PDO)", level: 80, icon: FaPhp, color: "#6366f1" },
     { name: "Dart", level: 70, icon: SiDart, color: "#0284c7" },
-    { name: "SQL", level: 80, icon: FaDatabase, color: "#f59e0b" }
+    { name: "SQL", level: 85, icon: FaDatabase, color: "#f59e0b" }
   ],
   Frameworks: [
-    { name: "React.js", level: 75, icon: FaReact, color: "#0ea5e9" },
-    { name: "Node.js", level: 70, icon: FaNodeJs, color: "#16a34a" },
+    { name: "Next.js", level: 80, icon: SiNextdotjs, color: "#0f172a", darkColor: "#f8fafc" },
+    { name: "React.js", level: 80, icon: FaReact, color: "#0ea5e9" },
+    { name: "Node.js", level: 75, icon: FaNodeJs, color: "#16a34a" },
+    { name: "Tailwind CSS", level: 80, icon: SiTailwindcss, color: "#06b6d4" },
+    { name: "Prisma ORM", level: 80, icon: SiPrisma, color: "#2d3748", darkColor: "#f8fafc" },
     { name: "Flutter", level: 75, icon: SiFlutter, color: "#0284c7" },
     { name: "JavaFX", level: 70, icon: FaJava, color: "#ea580c" }
   ],
   Cybersecurity: [
-    { name: "Application Security", level: 75, icon: FaShieldAlt, color: "#10b981" },
-    { name: "RBAC & Access Control", level: 80, icon: FaUserShield, color: "#6366f1" },
+    { name: "Application Security", level: 80, icon: FaShieldAlt, color: "#10b981" },
+    { name: "RBAC & Access Control", level: 85, icon: FaUserShield, color: "#6366f1" },
+    { name: "Row-Level Security (RLS)", level: 80, icon: FaShieldAlt, color: "#06b6d4" },
+    { name: "JWT Authentication", level: 80, icon: SiJsonwebtokens, color: "#ec4899" },
     { name: "SQLi Prevention (PDO)", level: 80, icon: FaLock, color: "#0ea5e9" },
     { name: "bcrypt & Session Auth", level: 80, icon: FaLock, color: "#a855f7" },
-    { name: "Database Design (3NF)", level: 80, icon: FaProjectDiagram, color: "#f59e0b" }
+    { name: "Database Design (3NF)", level: 85, icon: FaProjectDiagram, color: "#f59e0b" }
   ],
   Libraries: [
     { name: "TensorFlow Lite", level: 75, icon: SiTensorflow, color: "#f97316" },
@@ -104,6 +111,7 @@ export const skillsData = {
     { name: "HTML5", level: 80, icon: FaHtml5, color: "#e34f26" },
     { name: "CSS3", level: 75, icon: FaCss3Alt, color: "#2563eb" },
     { name: "Fetch API", level: 80, icon: FaServer, color: "#0ea5e9" },
+    { name: "PostgreSQL", level: 80, icon: SiPostgresql, color: "#336791" },
     { name: "MySQL", level: 80, icon: SiMysql, color: "#0369a1" },
     { name: "MariaDB", level: 75, icon: SiMariadb, color: "#0284c7" }
   ],
@@ -117,6 +125,24 @@ export const skillsData = {
 };
 
 export const projectsData = [
+  {
+    id: "chamberly-doctor",
+    title: "Chamberly Doctor — Medical Chamber & Queue SaaS",
+    category: "Full Stack & AppSec",
+    badge: "5-Role Healthcare SaaS",
+    description: "Bilingual (EN/BN) medical chamber SaaS supporting 5 role-based portals, SSE real-time queue tracking & waiting-room TV display, digital prescriptions, billing, and PostgreSQL RLS security.",
+    fullDescription: "Engineered a production-grade, bilingual (English & Bangla) healthcare SaaS platform for private medical chambers in Bangladesh. Supports 5 role-based portals (Doctor, Chamber Assistant, Patient, Super Admin, Support Staff) with BMDC/NID verification, real-time queue tracking via Server-Sent Events (SSE), customizable digital prescriptions, billing analytics, and database-enforced security.",
+    image: "/project-chamberly.png",
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Prisma ORM", "PostgreSQL (RLS)", "JWT", "SSE", "Zod"],
+    githubUrl: "https://github.com/SazzadHossin/chamberly-doctor",
+    liveUrl: null,
+    featured: true,
+    highlights: [
+      "Architected a 35-model PostgreSQL database via Prisma ORM hardened with 58 Row-Level Security (RLS) policies, 26 state-machine triggers, and 51 SQL functions.",
+      "Implemented application security controls including HTTP-only JWT cookies, bcrypt hashing, Zod input validation, rate limiting, private KYC document streaming, and a 15-minute OTP patient record consent engine.",
+      "Built SSE real-time live queue tracking with a waiting-room TV display board, customizable A4 digital prescription builder, chamber/leave conflict handling, and fee billing analytics."
+    ]
+  },
   {
     id: "rfid-inventory",
     title: "RFID-Based Yarn Inventory Management System",
