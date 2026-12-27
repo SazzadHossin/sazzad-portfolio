@@ -15,7 +15,7 @@ export const About = () => {
       badgeColor: "bg-blue-500/10 text-blue-700 dark:text-blue-400 border-blue-500/25",
       title: "Graduate Major",
       description: "Pursuing Masters in Cyber Security (Professional) at Bangladesh University of Professionals (BUP) after graduating in BSc CSE from IUB.",
-      subtitle: "MSc Cyber Security @ BUP"
+      subtitle: "MSc in Cyber Security | BUP"
     },
     {
       icon: FaBriefcase,

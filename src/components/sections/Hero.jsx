@@ -58,7 +58,7 @@ export const Hero = ({ onOpenResume }) => {
           {/* Professional Status Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-brand-500/40 text-xs font-semibold text-brand-700 dark:text-brand-300 mb-6 shadow-glow">
             <FaShieldAlt className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400" />
-            <span>CSE Graduate (IUB) • MSc in Cyber Security @ BUP</span>
+            <span>BSc in CSE (IUB) • MSc in Cyber Security (BUP)</span>
           </div>
 
           {/* Name & Title */}
@@ -89,11 +89,11 @@ export const Hero = ({ onOpenResume }) => {
             </div>
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg glass-panel">
               <FaShieldAlt className="text-purple-600 dark:text-purple-400" />
-              <span>MSc Cyber Security @ BUP</span>
+              <span>MSc in Cyber Security | BUP</span>
             </div>
             <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg glass-panel">
               <FaGraduationCap className="text-emerald-600 dark:text-emerald-400" />
-              <span>BSc CSE @ IUB (2026)</span>
+              <span>BSc in CSE | IUB (2026)</span>
             </div>
           </div>
 

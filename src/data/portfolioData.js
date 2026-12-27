@@ -15,7 +15,7 @@ export const personalDetails = {
   title: "Software Engineer | MSc in Cyber Security (BUP) | Full Stack & AI",
   roles: [
     "Software Engineer",
-    "MSc in Cyber Security @ BUP",
+    "MSc in Cyber Security (BUP)",
     "Full Stack & AppSec Developer",
     "AI & Machine Learning Researcher"
   ],
@@ -39,7 +39,7 @@ export const personalDetails = {
     { name: "French", level: "Beginner" }
   ],
   stats: [
-    { label: "MSc Major @ BUP", value: "Cyber Sec" },
+    { label: "MSc Major (BUP)", value: "Cyber Sec" },
     { label: "SWE Internship", value: "Logic Soft" },
     { label: "IUB TechFest (67 Teams)", value: "4th Place" },
     { label: "Projects Built", value: "10+" }
